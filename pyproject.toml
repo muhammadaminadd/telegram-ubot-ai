@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tgub"
+dynamic = ["version"]
+description = "Telegram userbot CLI: read, search, download and talk to bots from your own account, with JSON output for scripts and AI agents"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["telethon>=1.36,<2"]
+keywords = ["telegram", "telethon", "userbot", "cli", "ai-agents"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Communications :: Chat",
+]
+
+[project.optional-dependencies]
+qr = ["qrcode"]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+tgub = "tgub.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "tgub.__version__" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

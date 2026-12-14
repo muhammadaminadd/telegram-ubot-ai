@@ -1,0 +1,21 @@
+# secrets and Telegram logins: never commit these
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+
+# downloaded media
+downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
