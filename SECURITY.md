@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please do not open a public issue for security problems. Use GitHub's private
-[vulnerability reporting](https://github.com/MuhammadAminAD/telegram-ubot-ai/security/advisories/new)
+[vulnerability reporting](https://github.com/muhammadaminadd/telegram-ubot-ai/security/advisories/new)
 instead. You should get an answer within a week.
 
 ## What counts

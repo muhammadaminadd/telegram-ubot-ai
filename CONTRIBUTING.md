@@ -5,7 +5,7 @@ Issues and pull requests are welcome.
 ## Setup
 
 ```bash
-git clone https://github.com/MuhammadAminAD/telegram-ubot-ai.git
+git clone https://github.com/muhammadaminadd/telegram-ubot-ai.git
 cd telegram-ubot-ai
 python -m venv .venv && . .venv/bin/activate
 pip install -e '.[dev,qr]'

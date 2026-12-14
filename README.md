@@ -1,6 +1,6 @@
 # tgub: Telegram userbot CLI
 
-[![CI](https://github.com/MuhammadAminAD/telegram-ubot-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhammadAminAD/telegram-ubot-ai/actions/workflows/ci.yml)
+[![CI](https://github.com/muhammadaminadd/telegram-ubot-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/muhammadaminadd/telegram-ubot-ai/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -13,7 +13,7 @@ Every command can print JSON (`--json`), so scripts and AI agents (Claude Code, 
 ## Quick start
 
 ```bash
-brew install MuhammadAminAD/tap/tgub     # or curl / Windows / pipx: see Install below
+brew install muhammadaminadd/tap/tgub     # or curl / Windows / pipx: see Install below
 export TG_API_ID=... TG_API_HASH=...      # from https://my.telegram.org
 tgub login
 tgub --json read @durov --limit 3
@@ -30,27 +30,27 @@ Pick one. Every method puts a `tgub` command on your PATH; open a new terminal a
 **macOS / Linux: Homebrew**
 
 ```bash
-brew install MuhammadAminAD/tap/tgub
+brew install muhammadaminadd/tap/tgub
 ```
 
 **macOS / Linux: one-line script** (no git or sudo needed; uses `uv` or `pipx`, installing `pipx` for you if missing)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/MuhammadAminAD/telegram-ubot-ai/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/muhammadaminadd/telegram-ubot-ai/main/install.sh | sh
 ```
 
 **Windows: PowerShell** (no admin rights needed; needs Python 3.10+, e.g. `winget install Python.Python.3.12`)
 
 ```powershell
-irm https://raw.githubusercontent.com/MuhammadAminAD/telegram-ubot-ai/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/muhammadaminadd/telegram-ubot-ai/main/install.ps1 | iex
 ```
 
 **Any OS: pipx / uv / pip**
 
 ```bash
-pipx install git+https://github.com/MuhammadAminAD/telegram-ubot-ai.git
-uv tool install git+https://github.com/MuhammadAminAD/telegram-ubot-ai.git
-pip install 'tgub[qr] @ git+https://github.com/MuhammadAminAD/telegram-ubot-ai.git'   # inside a virtualenv; [qr] adds QR login
+pipx install git+https://github.com/muhammadaminadd/telegram-ubot-ai.git
+uv tool install git+https://github.com/muhammadaminadd/telegram-ubot-ai.git
+pip install 'tgub[qr] @ git+https://github.com/muhammadaminadd/telegram-ubot-ai.git'   # inside a virtualenv; [qr] adds QR login
 ```
 
 Update: rerun the same command (`brew upgrade tgub` for Homebrew). Uninstall: `brew uninstall tgub`, `pipx uninstall tgub` or `uv tool uninstall tgub`.
@@ -175,7 +175,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities privately as desc
 
 `tgub` — o'z Telegram akkauntingiz nomidan terminaldan ishlash uchun CLI (userbot): t.me havolalarini ochish, kanal/guruh/chatlarni o'qish, qidirish, media yuklab olish, botlar bilan ishlash (`/start`, inline tugmalar, javob kutish), xabar yuborish, komment yozish, qo'shilish/chiqish, reaksiya va ovoz berish. `--json` bilan natija JSON ko'rinishida chiqadi, shuning uchun skriptlar va AI agentlar (masalan, Claude) ham ishlata oladi.
 
-1. O'rnatish: macOS/Linux — `brew install MuhammadAminAD/tap/tgub` yoki `curl -fsSL https://raw.githubusercontent.com/MuhammadAminAD/telegram-ubot-ai/main/install.sh | sh`; Windows (PowerShell) — `irm https://raw.githubusercontent.com/MuhammadAminAD/telegram-ubot-ai/main/install.ps1 | iex`.
+1. O'rnatish: macOS/Linux — `brew install muhammadaminadd/tap/tgub` yoki `curl -fsSL https://raw.githubusercontent.com/muhammadaminadd/telegram-ubot-ai/main/install.sh | sh`; Windows (PowerShell) — `irm https://raw.githubusercontent.com/muhammadaminadd/telegram-ubot-ai/main/install.ps1 | iex`.
 2. <https://my.telegram.org> → **API development tools** bo'limidan `api_id` va `api_hash` oling va ularni `.env` fayliga (`TG_API_ID`, `TG_API_HASH`) yozing.
 3. Bir marta kiring: `tgub login` (yoki `tgub login --qr`), so'ng `tgub me`.
 

@@ -22,9 +22,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/MuhammadAminAD/telegram-ubot-ai"
-Issues = "https://github.com/MuhammadAminAD/telegram-ubot-ai/issues"
-Changelog = "https://github.com/MuhammadAminAD/telegram-ubot-ai/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/muhammadaminadd/telegram-ubot-ai"
+Issues = "https://github.com/muhammadaminadd/telegram-ubot-ai/issues"
+Changelog = "https://github.com/muhammadaminadd/telegram-ubot-ai/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 qr = ["qrcode"]

@@ -1,8 +1,8 @@
 # Install tgub on Windows (PowerShell):
-#   irm https://raw.githubusercontent.com/MuhammadAminAD/telegram-ubot-ai/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/muhammadaminadd/telegram-ubot-ai/main/install.ps1 | iex
 # No git needed. Uses uv if present, else pipx, else installs pipx for the current user. No admin rights needed.
 
-$src = if ($env:TGUB_SOURCE) { $env:TGUB_SOURCE } else { 'https://github.com/MuhammadAminAD/telegram-ubot-ai/archive/refs/heads/main.zip' }
+$src = if ($env:TGUB_SOURCE) { $env:TGUB_SOURCE } else { 'https://github.com/muhammadaminadd/telegram-ubot-ai/archive/refs/heads/main.zip' }
 
 function Say($m) { Write-Host "tgub: $m" }
 

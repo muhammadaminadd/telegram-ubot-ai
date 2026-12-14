@@ -1,10 +1,10 @@
 #!/bin/sh
 # Install tgub on macOS / Linux:
-#   curl -fsSL https://raw.githubusercontent.com/MuhammadAminAD/telegram-ubot-ai/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/muhammadaminadd/telegram-ubot-ai/main/install.sh | sh
 # No git needed. Uses uv if present, else pipx, else installs pipx for the current user. Never uses sudo.
 set -eu
 
-SRC="${TGUB_SOURCE:-https://github.com/MuhammadAminAD/telegram-ubot-ai/archive/refs/heads/main.zip}"
+SRC="${TGUB_SOURCE:-https://github.com/muhammadaminadd/telegram-ubot-ai/archive/refs/heads/main.zip}"
 
 say() { printf '%s\n' "tgub: $*"; }
 die() { printf '%s\n' "tgub: $*" >&2; exit 1; }
