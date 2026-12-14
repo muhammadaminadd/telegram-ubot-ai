@@ -29,3 +29,28 @@ jobs:
       - run: ruff check .
       - run: pytest -q
       - run: tgub --help
+
+  install:
+    # Runs the one-line installers from this checkout on every OS.
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: install.sh
+        if: runner.os != 'Windows'
+        run: |
+          TGUB_SOURCE="$PWD" sh install.sh
+          "$HOME/.local/bin/tgub" --version
+      - name: install.ps1
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $env:TGUB_SOURCE = (Get-Location).Path
+          ./install.ps1
+          & "$env:USERPROFILE\.local\bin\tgub.exe" --version
