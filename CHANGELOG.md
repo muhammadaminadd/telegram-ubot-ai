@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Ready-made agent integrations: Claude Code and Antigravity skill, Codex `AGENTS.md`, Cursor rule (`integrations/`), with one-line install commands in the README
+
 ## 0.1.0 (2026-12-14)
 
 First public release.
