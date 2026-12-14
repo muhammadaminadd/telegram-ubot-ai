@@ -1,0 +1,12 @@
+# Changelog
+
+## Unreleased
+
+## 0.1.0 (2026-12-14)
+
+First public release.
+
+- 23 commands: `login`, `logout`, `me`, `dialogs`, `info`, `resolve`, `open`, `read`, `send`, `edit`, `delete`, `forward`, `wait`, `ask`, `start`, `click`, `join`, `leave`, `download`, `react`, `vote`, `mark-read`, `members`
+- `--json` output on every command; exit codes 0 ok, 1 error, 2 not configured / not logged in, 3 flood wait
+- Session files stored in `~/.config/tgub` with `0700`/`0600` permissions
+- Optional QR login (`pip install 'tgub[qr]'`)

@@ -1,17 +1,34 @@
 # tgub: Telegram userbot CLI
 
+[![CI](https://github.com/MuhammadAminAD/telegram-ubot-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhammadAminAD/telegram-ubot-ai/actions/workflows/ci.yml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 `tgub` lets you act inside **your own Telegram account** from the shell: open t.me links, read channels, groups and chats, search messages, download media, talk to bots (`/start`, inline buttons, waiting for replies), send, reply and comment, join and leave, react and vote.
 
 Every command can print JSON (`--json`), so scripts and AI agents (Claude Code, Codex, etc.) can drive Telegram the same way a person would. It is a thin layer over [Telethon](https://github.com/LonamiWebs/Telethon).
 
 > **Warning: this is a userbot.** It logs in as you, not as a bot. Automating a personal account is allowed by Telegram's API terms only within limits: bulk or unsolicited messaging, mass joining, scraping members to contact them or other spam-like behaviour can get the account **limited or banned permanently**. Use it for your own, human-scale tasks. You are responsible for what you do with it.
 
+## Quick start
+
+```bash
+pipx install git+https://github.com/MuhammadAminAD/telegram-ubot-ai.git
+export TG_API_ID=... TG_API_HASH=...      # from https://my.telegram.org
+tgub login
+tgub --json read @durov --limit 3
+```
+
+## Contents
+
+[Install](#install) · [Setup](#setup) · [Security](#security) · [Usage](#usage) · [AI agents](#using-it-from-an-ai-agent) · [Development](#development) · [O'zbekcha](#ozbekcha-qisqacha)
+
 ## Install
 
 Python 3.10+ is required.
 
 ```bash
-pipx install git+https://github.com/<your-github-user>/telegram-ubot-ai.git
+pipx install git+https://github.com/MuhammadAminAD/telegram-ubot-ai.git
 # or, from a clone:
 pipx install .            # add QR login support: pipx install '.[qr]'
 pip install '.[qr]'       # inside a virtualenv works too
@@ -131,11 +148,13 @@ pip install -e '.[dev,qr]'
 ruff check . && pytest
 ```
 
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
 ## O'zbekcha qisqacha
 
 `tgub` — o'z Telegram akkauntingiz nomidan terminaldan ishlash uchun CLI (userbot): t.me havolalarini ochish, kanal/guruh/chatlarni o'qish, qidirish, media yuklab olish, botlar bilan ishlash (`/start`, inline tugmalar, javob kutish), xabar yuborish, komment yozish, qo'shilish/chiqish, reaksiya va ovoz berish. `--json` bilan natija JSON ko'rinishida chiqadi, shuning uchun skriptlar va AI agentlar (masalan, Claude) ham ishlata oladi.
 
-1. O'rnatish: `pipx install .` (QR bilan kirish uchun `pipx install '.[qr]'`).
+1. O'rnatish: `pipx install git+https://github.com/MuhammadAminAD/telegram-ubot-ai.git` (QR bilan kirish uchun `pipx install '.[qr]'`).
 2. <https://my.telegram.org> → **API development tools** bo'limidan `api_id` va `api_hash` oling va ularni `.env` fayliga (`TG_API_ID`, `TG_API_HASH`) yozing.
 3. Bir marta kiring: `tgub login` (yoki `tgub login --qr`), so'ng `tgub me`.
 
