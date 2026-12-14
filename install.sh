@@ -22,7 +22,7 @@ else
   done
   [ -n "$PY" ] || die "Python 3.10+ not found. Install it (https://www.python.org/downloads/ or 'brew install python') and run this again."
 
-  if ! command -v pipx >/dev/null 2>&1 && ! "$PY" -m pipx --version >/dev/null 2>&1; then
+  if ! "$PY" -m pipx --version >/dev/null 2>&1; then
     say "installing pipx for the current user"
     "$PY" -m pip install --user --quiet pipx 2>/dev/null \
       || "$PY" -m pip install --user --quiet --break-system-packages pipx \

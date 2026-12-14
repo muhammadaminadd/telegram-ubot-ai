@@ -53,4 +53,5 @@ jobs:
         run: |
           $env:TGUB_SOURCE = (Get-Location).Path
           ./install.ps1
-          & "$env:USERPROFILE\.local\bin\tgub.exe" --version
+          $bin = py -3 -m pipx environment --value PIPX_BIN_DIR
+          & (Join-Path $bin "tgub.exe") --version
