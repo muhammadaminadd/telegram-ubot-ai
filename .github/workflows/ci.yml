@@ -44,9 +44,11 @@ jobs:
           python-version: "3.12"
       - name: install.sh
         if: runner.os != 'Windows'
+        # runners ship a shared PIPX_HOME that pipx refuses to use; give it a private one
         run: |
+          export PIPX_HOME="$RUNNER_TEMP/pipx" PIPX_BIN_DIR="$RUNNER_TEMP/bin"
           TGUB_SOURCE="$PWD" sh install.sh
-          "$HOME/.local/bin/tgub" --version
+          "$PIPX_BIN_DIR/tgub" --version
       - name: install.ps1
         if: runner.os == 'Windows'
         shell: pwsh
